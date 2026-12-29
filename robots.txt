@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mamun390.github.io/sitemap.xml
+Sitemap: https://mdabdullahalmamun-ju.github.io/sitemap.xml
